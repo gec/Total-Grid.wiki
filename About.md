@@ -17,4 +17,4 @@ This Green Energy Corp sponsored community fosters innovation and collaboration 
 * Each project has its own issue tracking system for enhancements and defects to be worked on. 
 
 
-Join our mailing list for the latest news and updates
+[Join our mailing list for the latest news and updates](support@totalgrid.org)
