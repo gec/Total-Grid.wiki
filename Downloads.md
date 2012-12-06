@@ -5,4 +5,4 @@ Each project has its own download section. You can download working files to rev
 
 ## Currently available downloads
 
-Contributor License Agreemeent (CLA)  If you wish to contribute code to an individual project you will need to fill out and submit a CLA. 
+[Contributor License Agreement](http://www.totalgrid.org/storage/GECContributionLicenseAgreement.doc(CLA)  If you wish to contribute code to an individual project you will need to fill out and submit a CLA. 
