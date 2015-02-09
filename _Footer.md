@@ -1,1 +1,1 @@
-![](https://yt3.ggpht.com/-WN2QoG2w_j8/AAAAAAAAAAI/AAAAAAAAAAA/BWEYAdxfiq4/s900-c-k-no/photo.jpg)
+![](https://www.jetbrains.com/company/docs/logo_jetbrains.png)
